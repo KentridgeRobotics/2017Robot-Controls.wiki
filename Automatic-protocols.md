@@ -15,20 +15,16 @@ Sensor software for implementing these protocols
 * Find the range and direction to the basket in a camera image
 
 Controls for the protocols
-* Place a gear 
 
+Place a gear
 
-
-`while angle to gear lift > some epsilon`
-
-`    turn toward gear lift`
-
-`while distance to gear lift > epsilon`
-
-`    move towards gear lift`
-
-`drop off gear (a sequence of steps)`
+* while angle to gear lift > some epsilon
+** turn toward gear lift
+* while distance to gear lift > epsilon
+** move towards gear lift
+* drop off gear (a sequence of steps)`
 
 Experimentation
 
 * What is the "optimal" range to the basket for the shooter?
+* Are there 
