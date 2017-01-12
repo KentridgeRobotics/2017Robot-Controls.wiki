@@ -19,11 +19,15 @@ Controls for the protocols
 
 
 
-`    while angle to gear lift > some epsilon`
-        `turn toward gear lift`
-    `while distance to gear lift > epsilon`
-        `move towards gear lift`
-    `drop off gear`
+`while angle to gear lift > some epsilon`
+
+`    turn toward gear lift`
+
+`while distance to gear lift > epsilon`
+
+`    move towards gear lift`
+
+`drop off gear`
 
 Experimentation
 
