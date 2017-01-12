@@ -17,6 +17,8 @@ Sensor software for implementing these protocols
 Controls for the protocols
 * Place a gear 
 
+`Code`
+
     while angle to gear lift > some epsilon
         turn toward gear lift
     while distance to gear lift > epsilon
