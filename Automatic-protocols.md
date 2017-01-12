@@ -27,7 +27,7 @@ Controls for the protocols
 
 `    move towards gear lift`
 
-`drop off gear`
+`drop off gear (a sequence of steps)`
 
 Experimentation
 
