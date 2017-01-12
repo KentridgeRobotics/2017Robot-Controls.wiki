@@ -8,3 +8,20 @@ Once the robot is in the right neighborhood, have a protocol that can automatica
 
 Once the robot is in the right neighborhood, a protocol that will navigate to the "optimal" position to shoot a basket, and then take one or more shots.
 
+
+Sensor software for implementing these protocols
+
+* Find the range and direction to the lift in a camera image
+* Find the range and direction to the basket in a camera image
+
+Controls for the protocols
+* Place a gear 
+    while angle to gear lift > some epsilon
+        turn toward gear lift
+    while distance to gear lift > epsilon
+        move towards gear lift
+    drop off gear
+
+Experimentation
+
+* What is the "optimal" range to the basket for the shooter?
