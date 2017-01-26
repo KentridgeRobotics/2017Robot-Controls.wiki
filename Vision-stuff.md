@@ -1,2 +1,5 @@
 Links
-* FRC Strategies for vision programming [https://wpilib.screenstepslive.com/s/4485/m/24194/l/682117-strategies-for-vision-programming](https://wpilib.screenstepslive.com/s/4485/m/24194/l/682117-strategies-for-vision-programming)* 2017 FRC vision examples [https://wpilib.screenstepslive.com/s/4485/m/24194/l/682952-2017-vision-examples](https://wpilib.screenstepslive.com/s/4485/m/24194/l/682952-2017-vision-examples)
+* FRC Strategies for vision programming [https://wpilib.screenstepslive.com/s/4485/m/24194/l/682117-strategies-for-vision-programming](https://wpilib.screenstepslive.com/s/4485/m/24194/l/682117-strategies-for-vision-programming)
+
+
+* 2017 FRC vision examples [https://wpilib.screenstepslive.com/s/4485/m/24194/l/682952-2017-vision-examples](https://wpilib.screenstepslive.com/s/4485/m/24194/l/682952-2017-vision-examples)
