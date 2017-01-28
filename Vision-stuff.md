@@ -9,3 +9,5 @@ Links
 [https://github.com/WPIRoboticsProjects/GRIP](https://github.com/WPIRoboticsProjects/GRIP)
 
 * GRIP example: [Find the yellow square](https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Find-the-yellow-square!)
+
+* [Processing images for the 2017 game](http://wpilib.screenstepslive.com/s/4485/m/24194/l/683625-processing-images-from-the-2017-frc-game)
