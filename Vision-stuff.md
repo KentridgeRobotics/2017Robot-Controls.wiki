@@ -1,4 +1,6 @@
 Links
+* FRC tips on getting distance and identifying targets: http://wpilib.screenstepslive.com/s/4485/m/24194/l/288985-identifying-and-processing-the-targets
+
 * FRC Strategies for vision programming [https://wpilib.screenstepslive.com/s/4485/m/24194/l/682117-strategies-for-vision-programming](https://wpilib.screenstepslive.com/s/4485/m/24194/l/682117-strategies-for-vision-programming)
 
 * 2017 FRC vision examples [https://wpilib.screenstepslive.com/s/4485/m/24194/l/682952-2017-vision-examples](https://wpilib.screenstepslive.com/s/4485/m/24194/l/682952-2017-vision-examples)
