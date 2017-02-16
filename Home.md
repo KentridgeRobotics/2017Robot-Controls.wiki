@@ -7,5 +7,6 @@ Welcome to the 2017Robot-Controls wiki!
 * Once you have that, more information on how to implement the Talon SRX can be found in the software manual (http://www.ctr-electronics.com/downloads/pdf/Talon%20SRX%20Software%20Reference%20Manual.pdf) starting at page 30
 * CANTalon Java API (http://www.ctr-electronics.com/downloads/api/java/html/index.html)
 * FRC 2017 game manual: http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system
+* Parallax IR Sensor datasheet (graph on page 5): http://www.mouser.com/ds/2/321/gp2y0a21yk_e-3493.pdf
 
 ## 
