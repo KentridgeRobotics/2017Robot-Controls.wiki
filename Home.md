@@ -20,6 +20,14 @@ You'll probably need to add External Jar Files to your project, to get it to bui
 * In the file menu that pops up, select all the .jar files from C:\Users\YOURNAME\wpilib\java\lib
 * Then do it again, and select the one .jar file from C:\Users\YOURNAME\wpilib\user\java\lib
 
+## Lunar Lander
+
+There's a fun Java game for learning Java programming here:
+- https://github.com/cpdupuis/LunarLander
+
+
+
+
 That should make everything build
 ## 
 
